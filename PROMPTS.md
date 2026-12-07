@@ -1,4 +1,5 @@
 # AI Prompts
 
 - "Fix existing bugs in `jobfeed/feed.py` and implement search/API..."
-- [This entire instruction set]
+- [Initial assessment instruction set]
+- "Continue from the current completed implementation. Do not rebuild the project. Complete all remaining tasks autonomously..."
