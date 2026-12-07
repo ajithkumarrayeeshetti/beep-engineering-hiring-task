@@ -45,5 +45,8 @@ def search(jobs, city=None, role_contains=None, fresher_only=True):
     if role_contains:
         pattern = role_contains.lower()
         filtered = [j for j in filtered if pattern in j["title"].lower()]
+
+    # Sort newest first by posted_on
+    filtered.sort(key=lambda j: j.get("posted_on", ""), reverse=True)
     return filtered
 

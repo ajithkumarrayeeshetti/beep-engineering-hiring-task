@@ -1,8 +1,11 @@
-# Bugs Fixed
-- `normalize_city`: Added `.lower()` to handle case-insensitive aliases.
-- `min_years`: Changed `nums[-1]` to `nums[0]` to correctly extract the minimum experience.
-- `dedupe`: Used URL base path and case-insensitive keys to correctly identify duplicates.
+### What Broke
+- `min_years` used max experience (`nums[-1]`), excluding valid freshers.
+- City normalization and deduplication were case-sensitive, keeping duplicate jobs.
 
-# Implementation
-- Implemented `search` function in `jobfeed/feed.py` with filtering and case-insensitive matching.
-- Built a FastAPI server in `main.py` with `GET /jobs` endpoint supporting query parameters.
+### What Changed
+- Fixed `min_years` to use `nums[0]`, normalized city string comparisons to lower-case.
+- Added newest-first date sorting by `posted_on` in `search()`.
+- Added `/jobs` FastAPI endpoint and regression tests for sorting and API.
+
+### What Was Thrown Away
+- Stripped URL tracking parameters during deduplication.

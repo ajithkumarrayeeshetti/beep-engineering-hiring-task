@@ -1,4 +1,5 @@
-from fastapi import FastAPI, RedirectResponse
+from fastapi import FastAPI
+from fastapi.responses import RedirectResponse
 from jobfeed.feed import load, search
 import uvicorn
 
