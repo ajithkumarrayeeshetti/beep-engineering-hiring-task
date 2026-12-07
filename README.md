@@ -1,26 +1,18 @@
-# Job Feed Starter
-Tiny Python job feed application with search and API.
+# Job Feed API
 
-## Live Deployment
-API URL: [https://beep-engineering-backend.onrender.com/jobs](https://beep-engineering-backend.onrender.com/jobs)
-Swagger Docs: [https://beep-engineering-backend.onrender.com/docs](https://beep-engineering-backend.onrender.com/docs)
-
-## Installation
-```bash
-pip install -r requirements.txt
-```
-
-## Running the API Locally
-```bash
-python main.py
-```
-Swagger UI available at `http://localhost:8000/docs`.
-
-## Testing
-```bash
-pytest
-```
+Backend hiring assessment project providing a REST API for job filtering.
 
 ## API Endpoints
-- `GET /jobs`: List jobs
-- `GET /jobs?city=Pune&q=analyst&fresher_only=true`
+- `GET /jobs`: Returns job list (default: freshers only, newest first).
+- Parameters: `city` (string), `q` (role substring), `fresher_only` (boolean).
+
+## Local Development
+1. Install dependencies: `pip install -r requirements.txt`
+2. Run server: `python main.py`
+3. Swagger Docs: `http://localhost:8000/docs`
+
+## Testing
+`pytest`
+
+## Deployment
+Live API: https://beep-engineering-backend.onrender.com/jobs

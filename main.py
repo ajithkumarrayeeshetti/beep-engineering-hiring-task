@@ -2,9 +2,6 @@ from fastapi import FastAPI, RedirectResponse
 from jobfeed.feed import load, search
 import uvicorn
 
-# Co-Authored-By: Claude Code <noreply@anthropic.com>
-# 🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
 app = FastAPI()
 jobs = load()
 
